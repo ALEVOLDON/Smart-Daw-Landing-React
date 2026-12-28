@@ -6,7 +6,7 @@
 [build.environment]
   NODE_VERSION = "20"
   # Ограничиваем установку optional dependencies для стабильности сборки (rollup)
-  NPM_CONFIG_OPTIONAL = "false"
+  # NPM_CONFIG_OPTIONAL = "false" # disabled: Rollup 4 needs optional native binaries
 
 # Маршрутизация для SPA (на случай, если Netlify не подхватит _redirects из public)
 [[redirects]]
